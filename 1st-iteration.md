@@ -18,5 +18,6 @@ The team members are going to communicate via Slack, communication with the clie
 * Both unit tests and automated UI tests will be written
 * The code will be reviewed by the co-developers during the development process
 * Verification will be done by the tester
-* Validation will be done by the client
+* Validation will be done by the client 
+
 ### Scope
