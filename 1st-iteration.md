@@ -6,10 +6,10 @@ _At least seven measurable non-functional requirements are present. Reading the 
 
 # Project plan
 ### Roles in project
-Liis -  
-Leelo -  
-Janno -  
-Tanel -  
+Liis (lucyhilltop) -  
+Leelo (leelokas) -  
+Janno (JannoTilk) -  
+Tanel (tjoosep) -  
 ### Communication means
 Slack
 ### Work process
