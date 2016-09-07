@@ -8,6 +8,7 @@ _At least seven measurable non-functional requirements are present. Reading the 
 * Vacation can be planned with minimum 4 clicks / under 2min
 * Application shall work with latest version of Chrome, Firefox
 * Application shall work with Win8.1, Win10, Linux Ubuntu 16, Linux Mint
+* XML download will not take longer than 2 seconds under normal conditions (internet speed at least ...)
 
 # Project plan
 ### Roles in project
