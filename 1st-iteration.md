@@ -6,7 +6,8 @@ _At least seven measurable non-functional requirements are present. Reading the 
 * Css 0% mistakes
 * UI will show 100% with following screen resolutions
 * Vacation can be planned with minimum 4 clicks / under 2min
-* 
+* Application shall work with latest version of Chrome, Firefox
+* Application shall work with Win8.1, Win10, Linux Ubuntu 16, Linux Mint
 
 # Project plan
 ### Roles in project
