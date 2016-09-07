@@ -6,7 +6,7 @@ _At least seven measurable non-functional requirements are present. Reading the 
 
 # Project plan
 ### Roles in project
-Roles in project change per iteration. Since the 1st iteration is mainly planning all team members will act as analysts. Afterwards, when there are more programming tasks then all team members will act as developers with strengths in different areas: Leelo - frontend lead, Janno - backend, sales, Liis - tester, PM, Tanel - backend lead. 
+Roles in project change per iteration. Since the 1st iteration is mainly planning all team members will act as analysts. Afterwards, when there are more programming tasks then all team members will act as developers with strengths in different areas: Leelo - frontend lead; Janno - backend developer sales; Liis - tester, PM; Tanel - backend lead. 
 
 ### Communication means
 The team members are going to communicate via Slack, communication with the client will be weekly meetups and if necessary, via Slack.
