@@ -6,10 +6,8 @@ _At least seven measurable non-functional requirements are present. Reading the 
 
 # Project plan
 ### Roles in project
-Liis (lucyhilltop) -  
-Leelo (leelokas) -  
-Janno (JannoTilk) -  
-Tanel (tjoosep) -  
+Roles in project change per iteration. Since the 1st iteration is mainly planning all team members act as analysts. Afterwards, when there are more programming tasks then all team members will act as developers. 
+
 ### Communication means
 Slack
 ### Work process
