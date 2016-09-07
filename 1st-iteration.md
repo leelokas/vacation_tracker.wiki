@@ -19,5 +19,7 @@ The team members are going to communicate via Slack, communication with the clie
 * The code will be reviewed by the co-developers during the development process
 * Verification will be done by the tester
 * Validation will be done by the client 
-
+* Since the customer has expressed interest in our development process, he will have weekly demonstrations of our progress
+* Feedback will be given by the client during the weekly meetups and end users will review and give feedback the application after each iteration
+* After the assigned developer has finished the task, the task will be reassigned to another team member for testing. When the 'tester' decides the task was done successfully, the task will be done.
 ### Scope
