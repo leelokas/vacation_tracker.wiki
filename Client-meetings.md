@@ -1,0 +1,13 @@
+**08.09**
+* We made sure that we understand the problem the same way
+* Mostly we discussed about the scope of the project: 
+   1. We should start development process as early as possible  
+   2. How big the scope should go
+   3. Jira / SAF integration - how important are they? 
+   4. .xml file downloads
+* Have we done any kind of research about other vacation tracking applications? 
+(Examples: http://www.capterra.com/attendance-tracking-software/ )
+* In specific Use Cases we should be familiar with the corner cases - e.g Student leave, Pregnancy leave etc.
+* How to deal with the confidential information - we need to discuss this with _the coach_  
+* What are the next steps we should focus on
+* When is the next meeting? - There will be weekly stand-ups with the _client_
