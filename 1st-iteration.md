@@ -3,14 +3,17 @@
 1. 
 
 # Non-functional requirements
-_At least seven measurable non-functional requirements are present. Reading the requirements, I understand how you are going to measure whether the system satisfies a given requirement. Non-functional requirement include the initial architectural choices listing what technologies you are going to use in order to complete the project._
-* Css 0% mistakes
-* UI will show 100% with following screen resolutions
-* Vacation can be planned with minimum 4 clicks / under 2min
-* Application shall work with latest version of Chrome, Firefox
-* Application shall work with Win8.1, Win10, Linux Ubuntu 16, Linux Mint
-* XML download will not take longer than 2 seconds under normal conditions (internet speed at least ...)
-* 
+
+* The application should have 0 CSS mistakes according to [CSS Validator](https://jigsaw.w3.org/css-validator/validator.html.en).
+* The application should scale 100% with desktop, tablet and mobile screen sizes.
+* Vacation can be planned with minimum 4 clicks or under 2 minutes.
+* The application should support the latest web browser (Chrome v53.0+ and Firefox v48.0+ ) versions.
+* Application should work with Windows 8.1, Windows 10, Ubuntu 16 and Linux Mint 17.
+* XML file download will not take longer than 2 seconds under normal conditions (Internet speed >15.0 Mbps).
+* If the input data format changes, the developer will be able to make the required changes in < 20 person-hours (Extensibility)
+* The new user should be able to learn the application under 3 hours. (Ease of Use) 
+* The application should work 95% of the time. (Reliability)
+* Only authorized users are allowed to use the application. (Security)
 
 # Project plan
 ### Roles in project
