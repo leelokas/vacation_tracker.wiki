@@ -15,6 +15,7 @@
 * The application should work 95% of the time. (Reliability)
 * Only authorized users are allowed to use the application. (Security)
 * Initial architectural choices should be JHispter with AngularJS and Spring boot.
+* A filtering to get all vacations of all users of a span of a year will not take longer than 30 seconds under normal conditions 
 
 # Project plan
 ### Roles in project
