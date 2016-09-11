@@ -14,6 +14,7 @@
 * The new user should be able to learn the application under 3 hours. (Ease of Use) 
 * The application should work 95% of the time. (Reliability)
 * Only authorized users are allowed to use the application. (Security)
+* Initial architectural choices should be JHispter with AngularJS and Spring boot.
 
 # Project plan
 ### Roles in project
