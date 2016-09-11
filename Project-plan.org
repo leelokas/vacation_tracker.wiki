@@ -1,0 +1,50 @@
+* Project plan
+
+*** Roles in project
+Roles in project change per iteration. 
+
+Since the 1st iteration is mainly planning all team members will act as analysts.   
+During the next iterations team members will have following roles with some responsibilities shared, such as managing wiki, writing code and testing each others tasks:   
+
+*Leelo* - Frontend lead, designer;
+ 
+*Janno* - Backend developer, sales;  
+
+*Tanel* - Backend lead;   
+
+*Liis* - Tester, Project manager;
+
+_Afterwards, when there are more programming tasks then all team members will act as developers with strengths in different areas: Leelo - frontend lead; Janno - backend developer sales; Liis - tester, PM; Tanel - backend lead. _
+
+*** Communication means
+The team members are going to communicate via Slack. Communication with the client will be weekly meetups and if necessary, via Slack.
+*** Work process
+*How and using what materials the customer is going to understand what you are going to build*
+
++ Demos of our progress will be done during weekly meetups with the client.
+
+*How do you determine that the customer is accepting your solution proposal*
+
++ The customer will have many opportunities to offer input during the weekly demos to ensure that the application meets their needs.
+
+*How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)*
+
++ The tasks will be assigned by the project manager
++ The tasks will be implemented by the assignee of the task
++ Both unit tests and automated UI tests will be written
++ The code will be reviewed by the co-developers during the development process
++ Verification will be done by the tester
++ Validation will be done by the client 
+
+*When do you consider something ready to be published to the customer for review*
+
++ Since the customer has expressed great interest in our project, he will have weekly demonstrations of our progress. The customer can review and give feedback on everything we've managed to get done during the week
+
+*How do you gather feedback from the customer and/or end users*
++ Feedback will be given by the client during the weekly meetups and end users will review and give feedback the application after each iteration
+
+*What is the definition of DONE on a task*
++ After the assigned developer has finished the task, the task will be reassigned to another team member for testing. When the 'tester' decides the task was done successfully, the task will be done.
+
+* 
+ 
