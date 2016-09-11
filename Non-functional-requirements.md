@@ -3,7 +3,7 @@
 
 * The application should have 0 CSS mistakes according to [CSS Validator](https://jigsaw.w3.org/css-validator/validator.html.en).
 * The application should scale 100% with desktop, tablet and mobile screen sizes.
-* Vacation can be planned with minimum 4 clicks or under 2 minutes.
+* Vacation can be planned _with minimum 4 clicks **- prolly too much to hope for?**_ or under 2 minutes.
 * The application should support the latest web browser (Chrome v53.0+ and Firefox v48.0+ ) versions.
 * Application should work with Windows 8.1, Windows 10, Ubuntu 16 and Linux Mint 17.
 * XML file download will not take longer than 2 seconds under normal conditions (Internet speed >15.0 Mbps).
