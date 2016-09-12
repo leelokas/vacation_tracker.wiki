@@ -14,8 +14,6 @@ During the next iterations team members will have following roles with some resp
 
 *Liis* - Tester, Project manager;
 
-_Afterwards, when there are more programming tasks then all team members will act as developers with strengths in different areas: Leelo - frontend lead; Janno - backend developer sales; Liis - tester, PM; Tanel - backend lead._
-
 *** Communication means
 The team members are going to communicate via Slack. Communication with the client will be weekly meetups and if necessary, via Slack.
 *** Work process
