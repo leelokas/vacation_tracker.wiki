@@ -1,4 +1,6 @@
 **08.09**
+* Duration: ~60 minutes 
+* Attendees: Client, Liis, Janno, Tanel 
 * We made sure that we understand the problem the same way
 * Mostly we discussed about the scope of the project: 
    1. We should start development process as early as possible  
