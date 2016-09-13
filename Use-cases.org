@@ -1,0 +1,8 @@
+* Use cases
+
+** UC-1 Saving vacation request
+
+** UC-2 Sending vacation request for confirmation
+
+** UC-3 Vacations' overview
+
