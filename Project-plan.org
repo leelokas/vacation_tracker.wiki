@@ -10,7 +10,7 @@ During the next iterations team members will have following roles with some resp
  
 *Janno* - Backend developer, sales;  
 
-*Tanel* - Backend lead;   
+*Tanel* - Backend lead, scribe;   
 
 *Liis* - Tester, Project manager;
 
