@@ -18,7 +18,7 @@ There are four types of user roles: ‘user’, ‘manager’, ‘accountant’ 
          1. If the employee has been working for the company for less than a year the number days are calculated as followed: calendar days the person has worked for the company / calendar days of the year * 28  
          1. Of the 28 days, 14 days have to be consecutive   
      1. “Unpaid”  
-     1. “Sick leave”  
+     1. “Sick leave”  - *TBD*
      1. “Study leave”  
          1. Employee can take 30 days of study leave a year  
          1. If the employee is graduating from college/university, they are entitled for 15 extra vacation days  
