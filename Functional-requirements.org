@@ -6,7 +6,6 @@ There are four types of user roles: ‘user’, ‘manager’, ‘accountant’ 
      1. Admin should see a list of all users  
      1. Admin should be able to assign roles to all users  
      1. Admin should be able to assign all users to their respective managers  
-     *What about manager managers?*
 3. Users should be able to send in a request for a vacation  
      1. There should be 4 stages to every vacation request  
          1. “Saved” - vacation request is saved but not visible to others  
