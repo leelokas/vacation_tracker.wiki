@@ -13,3 +13,11 @@
 * How to deal with the confidential information - we need to discuss this with _the coach_  
 * What are the next steps we should focus on
 * When is the next meeting? - There will be weekly stand-ups with the _client_
+
+**13.09**
+* Duration: ~45 minutes
+* Attendees: Client, Liis, Janno, Leelo, Tanel
+* We went through through the Functional Requirements and customized them with the Customer. 
+* Discussed about the corner cases
+* Set next objectives for the week
+* Briefly talked about few use cases - how to implement them and what to keep in mind 
