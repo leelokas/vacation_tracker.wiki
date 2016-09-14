@@ -5,7 +5,6 @@
 * The application should scale 100% with desktop, tablet and mobile screen sizes.
 * Vacation can be planned with minimum 7 clicks or under 2 minutes.
 * The application should support the latest web browser (Chrome v53.0+ and Firefox v48.0+ ) versions.
-* Application should work with Windows 8.1, Windows 10, Ubuntu 16 and Linux Mint 17.
 * XML file download will not take longer than 5 seconds under normal conditions (Internet speed >15.0 Mbps).
 * If the input data format changes, the developer will be able to make the required changes in < 20 person-hours (Extensibility)
 * The new user should be able to learn the application under 30 minutes. (Ease of Use) 
