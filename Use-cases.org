@@ -1,8 +1,46 @@
 * Use cases
 
 ** UC-1 Saving vacation request
+*Preconditions*  
+
+User is on main page
+
+*Primary actor*  
+
+User 
+
+*Main scenario*  
+1. User clicks on 'Add new' button
+1. User selects the vacation type from a dropdown - type 'Paid' is default 
+1. User selects the start date
+1. User selects the end date
+1. User chooses the payment time - 'Paid before vacation' is default
+1. User clicks 'Save'
+1. The request is saved and user is shown a confirmation message about the successful save
+1. 'Delete' button is now active
+1. The request shows under User's vacation requests list in 'Saved' status
+
+*Alternative scenario(s)*  
+1. If user enters invalid start/end date(s), an error message will be displayed and request cannot be saved
+1. If user clicks 'Cancel' or 'Back' instead of 'Save', request will not be saved, the user is redirected to main page
+1. User chooses vacation type 'Sick leave' - (separate use case, will be linked, once properly defined)
 
 ** UC-2 Sending vacation request for confirmation
+*Preconditions*  
+
+*Primary actor*  
+
+*Main scenario*  
+
+*Alternative scenario(s)*  
 
 ** UC-3 Vacations' overview
+*Preconditions*  
+
+*Primary actor*  
+
+*Main scenario*  
+
+*Alternative scenario(s)*  
+
 
