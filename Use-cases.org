@@ -38,7 +38,7 @@ User
 
 *Main scenario* 
 1. User checks over the entered vacation details.
-1. User presses the 'Confirm' button when entered details are correct.
+1. User presses the 'Send to confirmation' button when entered details are correct.
 1. Entered vacation details will be sent to confirmation.
 1. User will be redirected to the main page.
 
