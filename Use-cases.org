@@ -28,15 +28,6 @@ User
 ** UC-2 Sending vacation request for confirmation
 *Preconditions*  
 
-*Primary actor*  
-
-*Main scenario*  
-
-*Alternative scenario(s)*  
-
-** UC-3 Vacations' overview
-*Preconditions*  
-
 The User has finished the vacation registration
 and is on the overview page
 
@@ -54,3 +45,13 @@ User
 1. If the User is not satisfied with the results / made a mistake, he/she presses 'Cancel' to start fixing the mistake.
 1. User can press 'Previous' or back-button to go to previous page.
 1. User presses the 'Cancel' button and leaves the page.
+
+** UC-3 Vacations' overview
+
+*Preconditions*  
+
+*Primary actor*  
+
+*Main scenario*  
+
+*Alternative scenario(s)*  
