@@ -43,4 +43,6 @@ The team members are going to communicate via Slack. Communication with the clie
 
 *What is the definition of DONE on a task*
 + After the assigned developer has finished the task, the task will be reassigned to another team member for testing. When the 'tester' decides the task was done successfully, the task will be done.
- 
+
+*** Scope
+[[leelokas/vacation_tracker/wiki/Initial-estimates][Initial estimates]]
