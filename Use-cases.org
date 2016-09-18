@@ -22,7 +22,8 @@ User
 
 *Alternative scenario(s)*  
 1. If user enters invalid start/end date(s), an error message will be displayed and request cannot be saved
-1. If user clicks 'Cancel' or 'Back' instead of 'Save', request will not be saved, the user is redirected to main page
+1. If user clicks 'Cancel' or 'X' instead of 'Save', request will not be saved, the user is redirected to main page
+1. If user clicks browser's 'Back' button, request will not be saved, edit-view is closed, the user is redirected to last visited URL
 1. User chooses vacation type 'Sick leave' - (separate use case, will be linked, once properly defined)
 
 ** UC-2 Sending vacation request for confirmation
@@ -42,9 +43,9 @@ User
 1. User will be redirected to the main page.
 
 *Alternative scenario(s)*  
-1. If the User is not satisfied with the results / made a mistake, he/she presses 'Edit' to start fixing the mistake.
-1. User can press 'Previous' or back-button to go to previous page.
-1. User presses the 'Cancel' button and leaves the page.
+1. If user is not satisfied with the results / made a mistake, he/she clicks 'Edit' to start fixing the mistake
+1. If user clicks 'Cancel', request will not be sent, the user is redirected to main page
+1. If user clicks browser's 'Back' button, request will not be sent, the user is redirected to previously visited URL
 
 ** UC-3 Vacations' overview
 
