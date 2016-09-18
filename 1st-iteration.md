@@ -5,7 +5,7 @@ The app is meant to simplify the vacation planning. It should make it easier for
 
 * ### [Functional requirements](https://github.com/leelokas/vacation_tracker/wiki/Functional-requirements)
 
-* ### [Use cases (TBD)](https://github.com/leelokas/vacation_tracker/wiki/Use-cases)
+* ### [Use cases](https://github.com/leelokas/vacation_tracker/wiki/Use-cases)
 
 * ### [Non-functional requirements](https://github.com/leelokas/vacation_tracker/wiki/Non-functional-requirements)
 
