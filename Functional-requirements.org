@@ -3,7 +3,7 @@
 There are four types of user roles: ‘user’, ‘manager’, ‘accountant’ and ‘admin’. Manager, accountant and admin also have the user role.   
 
 1. Users should be able to log in with their Reach-U LDAP account  
-1. Admin should be able to assign roles to users
+1. Admin should be able to assign roles to users [[/leelokas/vacation_tracker/issues/32][#32]], [[/leelokas/vacation_tracker/issues/33][#33]]
      1. Admin should see a list of all users 
      1. Admin should be able to assign roles to all users  
      1. Admin should be able to assign all users to their respective managers  
@@ -31,7 +31,7 @@ There are four types of user roles: ‘user’, ‘manager’, ‘accountant’ 
      1. Pregnancy and maternity leave  
      1. Parental leave  
 1. Users should be able to choose whether they want their vacation pay when the vacation starts or with their next salary
-1. The application should send out e-mails whenever a vacation request reaches a certain stage [[/leelokas/vacation_tracker/issues/30][#30]]
+1. The application should send out e-mails whenever a vacation request reaches a certain stage [[/leelokas/vacation_tracker/issues/30][#30]], [[/leelokas/vacation_tracker/issues/29][#29]]
      1. Users receive an e-mail whenever their vacation status changes 
      1. Managers receive an e-mail when one of their subordinates’ request reaches “Sent” stage  
      1. Accountants receive an e-mail when a vacation reaches the “Planned” stage  
