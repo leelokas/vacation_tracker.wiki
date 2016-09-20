@@ -23,7 +23,7 @@
 * Briefly talked about few use cases - how to implement them and what to keep in mind 
 
 **20.09**
-* Duration: ~25 minutes
+* Duration: ~27 minutes
 * Atendees: Client, Liis, Leelo, Tanel, Janno.
 * Started with the complete overview what we have done so far.
 * 2nd iteration deadline - what will be done for that.
