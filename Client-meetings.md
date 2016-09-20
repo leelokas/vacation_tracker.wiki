@@ -21,3 +21,11 @@
 * Discussed about the corner cases
 * Set next objectives for the week
 * Briefly talked about few use cases - how to implement them and what to keep in mind 
+
+**20.09**
+* Duration: ~25 minutes
+* Atendees: Client, Liis, Leelo, Tanel, Janno.
+* Started with the complete overview what we have done so far.
+* 2nd iteration deadline - what will be done for that.
+* Showed our first application, development issues in git, etc.
+* Discussed about milestones - when and what will be done.
