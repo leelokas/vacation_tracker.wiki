@@ -45,14 +45,4 @@ User
 *Alternative scenario(s)*  
 1. If user is not satisfied with the results / made a mistake, he/she clicks 'Edit' to start fixing the mistake
 1. If user clicks 'Back', request will not be sent, the user is redirected to previous page
-1. If user clicks browser's 'Back' button, request will not be sent, the user is redirected to previously visited URL
-
-** UC-3 Vacations' overview
-
-*Preconditions*  
-
-*Primary actor*  
-
-*Main scenario*  
-
-*Alternative scenario(s)*  
+1. If user clicks browser's 'Back' button, request will not be sent, the user is redirected to previously visited URL 
