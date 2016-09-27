@@ -24,8 +24,15 @@
 
 **20.09**
 * Duration: ~27 minutes
-* Atendees: Client, Liis, Leelo, Tanel, Janno.
+* Attendees: Client, Liis, Leelo, Tanel, Janno.
 * Started with the complete overview what we have done so far.
 * 2nd iteration deadline - what will be done for that.
 * Showed our first application, development issues in git, etc.
 * Discussed about milestones - when and what will be done.
+
+**27.09**
+* Duration: ~ 33 minutes
+* Attendees: Client, Leelo, Liis, Tanel, Janno.
+* Showed our application on the server. 
+* Client gave feedback to our UI solution.
+* Discussed milestones - TO-DO list for 2nd iteration.
