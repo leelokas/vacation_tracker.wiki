@@ -2,6 +2,8 @@ Welcome to the Vacation Tracker wiki!
 
 ### [Project proposal](https://courses.cs.ut.ee/2016/tvp/fall/uploads/Main/VacationTracking.pdf)
 
+### Project server @ http://95.85.40.120:8080/
+
 ### Project members:
 Liis Mäeots (lucyhilltop)  
 Leelo Rand (leelokas)  
