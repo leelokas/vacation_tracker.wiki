@@ -39,6 +39,8 @@ About 60-70h of work estimated for the 2nd iteration.
 
 [[/leelokas/vacation_tracker/issues/41][#41]] - 1h
 
+[[/leelokas/vacation_tracker/issues/42][#42]] - 1h
+
 *** 3rd iteration
 [[/leelokas/vacation_tracker/issues/5][#5]] - 8h
 
@@ -75,6 +77,8 @@ About 60-70h of work estimated for the 2nd iteration.
 [[/leelokas/vacation_tracker/issues/39][#39]] - 3h
 
 [[/leelokas/vacation_tracker/issues/40][#40]] - 4h
+
+[[/leelokas/vacation_tracker/issues/43][#43]] - 1h
 
 *** 4th iteration
 [[/leelokas/vacation_tracker/issues/34][#34]] - 2h
