@@ -38,7 +38,7 @@
 * Discussed milestones - TO-DO list for 2nd iteration.
 
 **04.10**
-* Duration: ~15 minutes
+* Duration: ~25 minutes
 * Attendees: Client, Leelo, Liis, Tanel, Janno.
 * Introduced mockups to our client. 
 * Showed our accomplishments in project - CI, front-end, etc. 
