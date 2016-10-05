@@ -4,6 +4,8 @@ Welcome to the Vacation Tracker wiki!
 
 ### Project server @ http://95.85.40.120:8080/
 
+### CI Jenkins @ http://95.85.40.120:8083/
+
 ### Project members:
 Liis Mäeots (lucyhilltop)  
 Leelo Rand (leelokas)  
