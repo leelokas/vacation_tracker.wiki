@@ -137,7 +137,7 @@ Application
 1. The application sends out emails to user, their manager and the accountant about the request reaching ‘Confirmed’ stage
 
 *Alternative scenario(s)*
-- User cancels the request - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]][[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-2-sending-vacation-request-for-confirmation][UC-2]]
+- User cancels the request - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]], [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-2-sending-vacation-request-for-confirmation][UC-2]]
 
 ** UC-7 Remaining ‘Paid’ vacation days
 
