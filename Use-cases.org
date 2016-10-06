@@ -50,6 +50,278 @@ User
 - If user clicks browser’s ‘Back’ button, request will not be sent, the user is redirected to previously visited URL
 - User clicks the ‘Send for confirmation’ button on main page’s list view.
 
+** UC-3 Sending sick leave request
+
+*Preconditions*
+
+User is on main page
+
+*Primary actor*
+
+User
+
+*Main scenario*
+1. User clicks on ‘Add new’ button
+1. User selects ‘Sick leave’ vacation type from dropdown
+1. User selects the start date
+1. The payment type is defaulted to ‘paid with salary’
+1. User clicks ‘Send for confirmation’ button
+1. User is shown a confirmation message about the successful request
+1. Request is automatically in ‘Confirmed’ stage
+1. Emails about the new request are sent to user, their manager and accountant
+1. User can add the end date of the request (UC-13)
+
+*Alternative scenario(s)*
+- If user enters invalid start/end date(s), an error message will be displayed and request cannot be saved
+- If user clicks browser’s ‘Back’ button, request will not be saved, edit-view is closed, the user is redirected to last visited URL
+- If the user clicks ‘Save’ instead of ‘Send for confirmation’, UC-1 applies, but user won’t be able to enter end date until request is in ‘Confirmed’ stage. 
+
+** UC-4 Confirming vacation request
+
+*Preconditions*
+- Manager has subordinates
+- Manager is on ‘Confirmation needed’ page
+- At least one vacation request has been sent for confirmation by a subordinate
+
+*Primary actor*
+
+Manager
+
+*Main scenario*
+1. On ‘Confirmation needed’ page manager sees an overview of all the requests sent to them for confirmation
+1. Manager clicks on the request they wish to confirm
+1. The click will open a detailed view of the request
+1. The manager checks over the vacation details
+1. Manager will click on ‘Confirm’ button if they agree with the details
+1. Manager confirms the confirmation
+1. Manager is redirected back to the ‘Confirmation needed’ page
+1. User gets an email that their request has been confirmed and is now in ‘Planned’ stage
+
+*Alternative scenario(s)*
+- Manager declines the request - UC-10
+- User cancels the request - UC-11
+- Manager clicks the ‘Confirm’ button on ‘Confirmation needed’ page’s list view.
+
+** UC-5 Vacation overview list
+
+*Preconditions*
+
+User is on the ‘Overview of vacations’ page
+
+*Primary actor*
+
+User
+
+*Main scenario*
+1. User sees an overview of all vacations in ‘Planned’/’Confirmed’ stage
+1. User can sort the vacations by attribute in ascending/descending order (e.g sort by start date, sort by user etc)
+ 1.  Once sorted, the vacation list will reorder according to the attribute chosen
+1. User can filter the vacations by attribute (e.g filter in all the vacations that start by a specific date, filter in all requests by specific user etc)
+1. Once filtered, the vacation list will only show the filtered in requests
+
+*Alternative scenario(s)*
+- User cannot filter by stage ‘Saved’ or ‘Sent’
+
+** UC-6 Vacation request reaches ‘Confirmed’ stage
+
+*Preconditions*
+- The vacation request is in ‘Planned’ stage
+- There’s 7 work days left until request’s start date
+
+*Primary actor*
+
+Application
+
+*Main scenario*
+1. The application automatically changes request stage from ‘Planned’ to ‘Confirmed’
+1. The application sends out emails to user, their manager and the accountant about the request reaching ‘Confirmed’ stage
+
+*Alternative scenario(s)*
+- User cancels the request - UC-11
+
+** UC-7 Remaining ‘Paid’ vacation days
+
+*Preconditions*
+
+User is logged in
+
+*Primary actor*
+
+User
+
+*Main scenario*
+1. On top of the page user can see
+  1. The vacation days remaining until the end of the year
+  1. The vacation days remaining earned by the current date
+1. Vacation days remaining earned by the current date will be recalculated each day
+1. User sends vacation request for confirmation (UC-2)
+1. If the vacation type was of ‘Paid’ type, the number of days requested will be subtracted from remaining vacation days 
+1. The remaining vacation days will be renewed
+
+*Alternative scenario(s)*
+- The ‘Paid’ type request will be rejected by the manager (UC-10)
+- The user cancels a ‘Paid’ type vacation request (UC-11)
+
+** UC-8 Export vacations
+
+*Preconditions*
+
+Accountant is on ‘Overview of vacations’ page
+
+*Primary actor*
+
+Accountant
+
+*Main scenario*
+1. The accountant can sort/filter the overview to their liking
+1. The accountant can
+  1. Select individual vacation requests for export
+  1. Click on ‘select all’ for all (filtered) requests to be selected for export
+1. Accountant clicks on ‘Export’ button
+1. A file in suitable format ((yet to hear whether the file has to be .txt or .xls)) can be downloaded
+
+*Alternative scenario(s)*
+- Accountant hasn’t selected any requests - instead of downloading an empty file a warning message is displayed
+- Accountant leaves the ‘Overview of vacations’ page - when returning, filtering and sorting is defaulted and no requests are selected
+
+** UC-9 Managing users
+
+*Preconditions*
+- Admin is logged in
+- Admin is on ‘Users’ page
+
+*Primary actor*
+
+Admin
+*Main scenario*
+1. Admin can sort/filter users to their liking
+1. Admin clicks on user
+1. A detailed view of the user’s data is opened
+1. Admin clicks on ‘Edit’
+1. Admin chooses a role for the user from a multiselect dropdown - defaulted to ‘User’
+1. Admin chooses a manager for the user from a dropdown
+1. Admin clicks ‘Save’
+1. The next time the user logs in they will have the manager and role(s) assigned by the admin
+
+*Alternative scenario(s)*
+- Admin clicks the ‘Edit’ button on ‘Users’ page’s list view
+- Admin clicks ‘Cancel’ or ‘X’ instead of ‘Save’, user details will not be modified, edit-view is closed
+- Admin clicks browser’s ‘Back’ button, user details will not be modified, edit-view is closed, the user is redirected to last visited URL
+
+** UC-10 Rejecting a request
+
+*Preconditions*
+- Manager has subordinates
+- Manager is on ‘Confirmation needed’ page
+- At least one vacation request has been sent for confirmation by a subordinate
+
+*Primary actor*
+
+Manager
+
+*Main scenario*
+1. On ‘Confirmation needed’ page manager sees an overview of all the requests sent to them for confirmation
+1. Manager clicks on the request they wish to reject
+1. The click will open a detailed view of the request
+1. The manager checks over the vacation details
+1. Manager doesn’t agree with the details and clicks on ‘Reject’ button
+1. Manager confirms the rejection
+1. Manager is redirected back to the ‘Confirmation needed’ page
+1. User gets an email that their request has been rejected and is now in ‘Saved’ stage
+
+*Alternative scenario(s)*
+- Manager clicks the ‘Reject’ button on ‘Confirmation needed’ page’s list view.
+- Manager confirms the request (UC-4)
+
+** UC-11 Cancelling a request
+
+*Preconditions*
+- User is on the main page
+- User has sent a vacation request so it’s either in ‘Sent’, ‘Planned’ or ‘Confirmed’ stage
+
+*Primary actor*
+
+User
+
+*Main scenario*
+1. User clicks on the vacation
+1. A detailed view of the request is opened
+1. User clicks ‘Cancel request’ button
+1. User confirms the cancellation of the request
+1. The request stage will be changed to ‘Save’
+1. ‘Edit’, ‘Send for confirmation’ and ‘Delete’ buttons will be active
+1. Emails about the change in request will be sent out
+1. To the user and manager
+1. If the request was in ‘Confirmed’ stage, then to accountant also
+
+*Alternative scenario(s)*
+- The user won’t confirm the cancellation - the request won’t be cancelled
+
+** UC-12 Deleting a request
+
+*Preconditions*
+- User is on main page
+- The request is in ‘Saved’ stage
+
+*Primary actor*
+
+User
+
+*Main scenario*
+1. User clicks on vacation
+1. A detailed view of the vacation is opened
+1. ‘Edit’, ‘Delete’ and ‘Send for confirmation’ buttons are active
+1. User clicks on ‘Delete’
+1. User confirms the deletion of the request
+1. The user is redirected to the main page
+1. The deleted request won’t appear in the user’s request list anymore
+
+*Alternative scenario(s)*
+- User doesn’t confirm the deletion
+
+** UC-13 Adding end date to ‘Sick leave’ request
+
+*Preconditions*
+- User is on main page
+- User has a sick leave request in ‘Confirmed’ stage without an end date
+
+*Primary actor*
+
+User
+
+*Main scenario*
+1. User clicks on vacation
+1. A detailed view of the vacation is opened
+1. User clicks on ‘Add end date’ button
+1. User chooses the end date
+1. User saves the change
+1. Emails are sent out to user, their manager and the accountant about the end of sick leave
+
+*Alternative scenario(s)*
+- User cancels the request (UC-11)
+
+** UC-14 Remaining ‘Study leave’ vacation days
+
+*Preconditions*
+- User is logged in
+- User has at least one ‘Study leave’ type vacation request for current year in stage ‘Sent’, ‘Planned’ or ‘Confirmed’
+
+*Primary actor*
+
+User
+
+*Main scenario*
+1. On top of the page user can see ‘Study leave’ type vacation days remaining until the end of the year
+1. User sends vacation request for confirmation (UC-2)
+1. If the vacation type was of ‘Study leave’ type, the number of days requested will be subtracted from remaining ‘Study leave’ type vacation days 
+1. The remaining ‘Study leave’ type vacation days will be renewed
+
+*Alternative scenario(s)*
+- User doesn’t have any ‘Study leave’ type vacation request for current year and the number isn’t displayed
+- The ‘Study leave’ type request will be rejected by the manager (UC-10)
+- The user cancels a ‘Study leave’ type vacation request (UC-11)
+
+
 
 
 
