@@ -16,7 +16,7 @@ There are four types of user roles: ‘user’, ‘manager’, ‘accountant’ 
      1. The request can be cancelled when in "Sent", "Planned" or "Confirmed" stage [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]]
          1. Once cancelled, the request goes back to "Saved" stage
      1. Request can be deleted only by the creator of the request when in "Saved" stage [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-12-deleting-a-request][UC-12]]
-1. The user should be able to choose from 6 different vacation types when creating a request 
+1. The user should be able to choose from 6 different vacation types when creating a request [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-1-saving-vacation-request][UC-1]]
      1. “Paid” vacation type  
          1. The user can take up to 28 days of paid vacation a year as set by the Estonian law [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-7-remaining-paid-vacation-days][UC-7]]
          1. If the user has been working for the company for less than a year, the number days are calculated as followed: calendar days the user has worked for the company / calendar days of the year * 28 [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-7-remaining-paid-vacation-days][UC-7]]
