@@ -26,6 +26,8 @@ User
 - If user clicks browser’s ‘Back’ button, request will not be saved, edit-view is closed, the user is redirected to last visited URL
 - User chooses vacation type ‘Sick leave’ - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-3-sending-sick-leave-request][UC-3]]
 
+*[[https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=label%3A%22Stage%201%22%20][Tasks]]*
+
 ** UC-2 Sending vacation request for confirmation
 
 *Preconditions*
@@ -49,6 +51,8 @@ User
 - If user clicks ‘Back’, request will not be sent, the user is redirected to previous page
 - If user clicks browser’s ‘Back’ button, request will not be sent, the user is redirected to previously visited URL
 - User clicks the ‘Send for confirmation’ button on main page’s list view.
+
+*[[https://github.com/leelokas/vacation_tracker/issues?q=label%3A%22Stage+2%22][Tasks]]*
 
 ** UC-3 Sending sick leave request
 
@@ -76,6 +80,8 @@ User
 - If user clicks browser’s ‘Back’ button, request will not be saved, edit-view is closed, the user is redirected to last visited URL
 - If the user clicks ‘Save’ instead of ‘Send for confirmation’, UC-1 applies, but user won’t be able to enter end date until request is in ‘Confirmed’ stage. 
 
+*[[https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=label%3A%22Sick%20leave%22%20][Tasks]]*
+
 ** UC-4 Confirming vacation request
 
 *Preconditions*
@@ -102,6 +108,8 @@ Manager
 - User cancels the request - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]]
 - Manager clicks the ‘Confirm’ button on ‘Confirmation needed’ page’s list view.
 
+*[[https://github.com/leelokas/vacation_tracker/issues?q=label%3A%22Stage+3%22][Tasks]]*
+
 ** UC-5 Vacation overview list
 
 *Preconditions*
@@ -122,6 +130,8 @@ User
 *Alternative scenario(s)*
 - User cannot filter by stage ‘Saved’ or ‘Sent’
 
+*[[https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=label%3A%22Vacation%20list%22%20][Tasks]]*
+
 ** UC-6 Vacation request reaches ‘Confirmed’ stage
 
 *Preconditions*
@@ -138,6 +148,8 @@ Application
 
 *Alternative scenario(s)*
 - User cancels the request - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]], [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-2-sending-vacation-request-for-confirmation][UC-2]]
+
+*[[https://github.com/leelokas/vacation_tracker/issues?q=label%3A%22Stage+4%22][Tasks]]*
 
 ** UC-7 Remaining ‘Paid’ vacation days
 
@@ -162,6 +174,8 @@ User
 - The ‘Paid’ type request will be rejected by the manager ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-10-rejecting-a-request][UC-10]])
 - The user cancels a ‘Paid’ type vacation request ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]])
 
+*[[https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=label%3ACalculations%20][Tasks]]*
+
 ** UC-8 Export vacations
 
 *Preconditions*
@@ -183,6 +197,8 @@ Accountant
 *Alternative scenario(s)*
 - Accountant hasn’t selected any requests - instead of downloading an empty file a warning message is displayed
 - Accountant leaves the ‘Overview of vacations’ page - when returning, filtering and sorting is defaulted and no requests are selected
+
+*[[https://github.com/leelokas/vacation_tracker/issues?q=label%3AExport][Tasks]]*
 
 ** UC-9 Managing users
 
@@ -207,6 +223,9 @@ Admin
 - Admin clicks the ‘Edit’ button on ‘Users’ page’s list view
 - Admin clicks ‘Cancel’ or ‘X’ instead of ‘Save’, user details will not be modified, edit-view is closed
 - Admin clicks browser’s ‘Back’ button, user details will not be modified, edit-view is closed, the user is redirected to last visited URL
+
+*[[https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=label%3AAdmin%20][Tasks]]*
+
 
 ** UC-10 Rejecting a request
 
