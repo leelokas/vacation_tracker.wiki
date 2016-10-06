@@ -24,7 +24,7 @@ There are four types of user roles: ‘user’, ‘manager’, ‘accountant’ 
      1. “Sick leave” type [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-3-sending-sick-leave-request][UC-3]]
          1. The user can only enter the start date when creating a "Sick leave" request
          1. When sick leave type vacation is sent by the user to be confirmed, the request skips the other stages and is automatically in "Confirmed" stage
-         1. The user can add the end date when the request is in "Confirmed" stage
+         1. The user can add the end date when the request is in "Confirmed" stage [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-13-adding-end-date-to-sick-leave-request][UC-13]]
      1. “Study leave”  
          1. The user can take 30 days of study leave a year  [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-14-remaining-study-leave-vacation-days][UC-14]]
          1. If the user is graduating from college/university, they are entitled for 15 extra vacation days  
