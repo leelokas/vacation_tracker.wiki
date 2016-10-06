@@ -24,7 +24,7 @@ User
 - If user enters invalid start/end date(s), an error message will be displayed and request cannot be saved
 - If user clicks ‘Cancel’ or ‘X’ instead of ‘Save’, request will not be saved, the user is redirected to main page
 - If user clicks browser’s ‘Back’ button, request will not be saved, edit-view is closed, the user is redirected to last visited URL
-- User chooses vacation type ‘Sick leave’ - UC-3
+- User chooses vacation type ‘Sick leave’ - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-3-sending-sick-leave-request][UC-3]]
 
 ** UC-2 Sending vacation request for confirmation
 
@@ -69,7 +69,7 @@ User
 1. User is shown a confirmation message about the successful request
 1. Request is automatically in ‘Confirmed’ stage
 1. Emails about the new request are sent to user, their manager and accountant
-1. User can add the end date of the request (UC-13)
+1. User can add the end date of the request ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-13-adding-end-date-to-sick-leave-request][UC-13]])
 
 *Alternative scenario(s)*
 - If user enters invalid start/end date(s), an error message will be displayed and request cannot be saved
@@ -98,8 +98,8 @@ Manager
 1. User gets an email that their request has been confirmed and is now in ‘Planned’ stage
 
 *Alternative scenario(s)*
-- Manager declines the request - UC-10
-- User cancels the request - UC-11
+- Manager declines the request - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-10-rejecting-a-request][UC-10]]
+- User cancels the request - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]]
 - Manager clicks the ‘Confirm’ button on ‘Confirmation needed’ page’s list view.
 
 ** UC-5 Vacation overview list
@@ -137,7 +137,7 @@ Application
 1. The application sends out emails to user, their manager and the accountant about the request reaching ‘Confirmed’ stage
 
 *Alternative scenario(s)*
-- User cancels the request - UC-11
+- User cancels the request - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]][[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-2-sending-vacation-request-for-confirmation][UC-2]]
 
 ** UC-7 Remaining ‘Paid’ vacation days
 
@@ -154,13 +154,13 @@ User
   1. The vacation days remaining until the end of the year
   1. The vacation days remaining earned by the current date
 1. Vacation days remaining earned by the current date will be recalculated each day
-1. User sends vacation request for confirmation (UC-2)
+1. User sends vacation request for confirmation ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-2-sending-vacation-request-for-confirmation][UC-2]])
 1. If the vacation type was of ‘Paid’ type, the number of days requested will be subtracted from remaining vacation days 
 1. The remaining vacation days will be renewed
 
 *Alternative scenario(s)*
-- The ‘Paid’ type request will be rejected by the manager (UC-10)
-- The user cancels a ‘Paid’ type vacation request (UC-11)
+- The ‘Paid’ type request will be rejected by the manager ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-10-rejecting-a-request][UC-10]])
+- The user cancels a ‘Paid’ type vacation request ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]])
 
 ** UC-8 Export vacations
 
@@ -231,7 +231,7 @@ Manager
 
 *Alternative scenario(s)*
 - Manager clicks the ‘Reject’ button on ‘Confirmation needed’ page’s list view.
-- Manager confirms the request (UC-4)
+- Manager confirms the request ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-4-confirming-vacation-request][UC-4]])
 
 ** UC-11 Cancelling a request
 
@@ -298,7 +298,7 @@ User
 1. Emails are sent out to user, their manager and the accountant about the end of sick leave
 
 *Alternative scenario(s)*
-- User cancels the request (UC-11)
+- User cancels the request ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]])
 
 ** UC-14 Remaining ‘Study leave’ vacation days
 
@@ -312,14 +312,14 @@ User
 
 *Main scenario*
 1. On top of the page user can see ‘Study leave’ type vacation days remaining until the end of the year
-1. User sends vacation request for confirmation (UC-2)
+1. User sends vacation request for confirmation ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-2-sending-vacation-request-for-confirmation][UC-2]])
 1. If the vacation type was of ‘Study leave’ type, the number of days requested will be subtracted from remaining ‘Study leave’ type vacation days 
 1. The remaining ‘Study leave’ type vacation days will be renewed
 
 *Alternative scenario(s)*
 - User doesn’t have any ‘Study leave’ type vacation request for current year and the number isn’t displayed
-- The ‘Study leave’ type request will be rejected by the manager (UC-10)
-- The user cancels a ‘Study leave’ type vacation request (UC-11)
+- The ‘Study leave’ type request will be rejected by the manager ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-10-rejecting-a-request][UC-10]])
+- The user cancels a ‘Study leave’ type vacation request ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]])
 
 
 
