@@ -1,4 +1,4 @@
-## 2nd iteration release notes
+## 2nd iteration
 
 **Live environment** is located at http://95.85.40.120:8080/#/
 
