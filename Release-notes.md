@@ -15,9 +15,9 @@ Features:
 ### Bug(s):
 [Bugs](https://github.com/leelokas/vacation_tracker/issues?q=is%3Aopen+is%3Aissue+label%3ABug)
 
-### Upcoming tasks related to the main use scenario (creating vacation requests):
-[Saved stage](https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3A%22Stage%201%22%20)
-[Sent stage](https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3A%22Stage%202%22%20)
-[Planned stage](https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3A%22Stage%203%22%20)
+### Upcoming tasks related to the main use scenario (creating vacation requests):  
+[Saved stage](https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3A%22Stage%201%22%20)  
+[Sent stage](https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3A%22Stage%202%22%20)  
+[Planned stage](https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3A%22Stage%203%22%20)  
 [Confirmed stage](https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=is%3Aopen%20is%3Aissue%20label%3A%22Stage%204%22%20)
 
