@@ -4,10 +4,15 @@
 
 Features: 
 * User can create new vacation
+
 * User can see his/her vacations and see co-workers vacations
+
 * User can edit his/her vacation
+
 * User can view created vacation and edit vacation from there
+
 * User can delete his/her vacation
+
 * New User is able to create new account and get account activation e-mail
 
 _TO-DO_
