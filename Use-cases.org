@@ -136,7 +136,7 @@ User
 
 *[[https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=label%3A%22Vacation%20list%22%20][Tasks]]*
 
-*[[https://collaborate.uxpin.com/892b52b4994ed8035605ffb4e7264178a0be1544#/pages/63628698/nosidebar][Mockup page]]*
+*[[https://collaborate.uxpin.com/7020f38b3feeabb0a23841abf1e5ec73b696730e#/pages/63525472/nosidebar][Mockup page]]*
 
 ** UC-6 Vacation request reaches ‘Confirmed’ stage
 
