@@ -18,6 +18,7 @@ Features:
 _TO-DO_
 
 ### Known Bugs:
+Here are some known bugs about the application. These bugs do not affect overall application functionality. 
 * User is able to set wrong vacation dates, i.e Start date is after End date
 * 
 
