@@ -219,6 +219,7 @@ Accountant
 *Primary actor*
 
 Admin
+
 *Main scenario*
 1. Admin can sort/filter users to their liking
 1. Admin clicks on user
