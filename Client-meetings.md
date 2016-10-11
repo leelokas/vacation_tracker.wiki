@@ -43,3 +43,10 @@
 * Introduced mockups to our client. 
 * Showed our accomplishments in project - CI, front-end, etc. 
 * Talked about next steps
+
+**11.10*
+* Duration: ~16 minutes
+* Attendees: Client, Leelo, Liis, Tanel, Janno.
+* What we did in the last iteration.
+* Talked about upcoming - 3rd - iteration.
+* What things to keep on focus - jira integration, e-mail sending, workflow.
