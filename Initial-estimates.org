@@ -19,8 +19,6 @@ About 70-80h of work estimated for the 2nd iteration.
 
 [[/leelokas/vacation_tracker/issues/19][#19]] - 1h
 
-[[/leelokas/vacation_tracker/issues/20][#20]] - 2h
-
 [[/leelokas/vacation_tracker/issues/22][#22]] - 1h
 
 [[/leelokas/vacation_tracker/issues/23][#23]] - 1h
@@ -46,7 +44,7 @@ About 70-80h of work estimated for the 2nd iteration.
 [[/leelokas/vacation_tracker/issues/47][#47]] - 1h
 
 *** 3rd iteration
-About 100-110h of work estimated for the 3rd iteration.
+About 100h of work estimated for the 3rd iteration.
 
 [[/leelokas/vacation_tracker/issues/5][#5]] - 8h
 
@@ -58,11 +56,13 @@ About 100-110h of work estimated for the 3rd iteration.
 
 [[/leelokas/vacation_tracker/issues/12][#12]] - 4h
 
-[[/leelokas/vacation_tracker/issues/13][#13]] - 10h
+[[/leelokas/vacation_tracker/issues/13][#13]] - 8h
 
 [[/leelokas/vacation_tracker/issues/15][#15]] - 4h
 
-[[/leelokas/vacation_tracker/issues/16][#16]] - 6h
+[[/leelokas/vacation_tracker/issues/16][#16]] - 4h
+
+[[/leelokas/vacation_tracker/issues/20][#20]] - 2h
 
 [[/leelokas/vacation_tracker/issues/21][#21]] - 2h
 
@@ -70,17 +70,13 @@ About 100-110h of work estimated for the 3rd iteration.
 
 [[/leelokas/vacation_tracker/issues/25][#25]] - 4h
 
-[[/leelokas/vacation_tracker/issues/26][#26]] - 2h
-
 [[/leelokas/vacation_tracker/issues/27][#27]] - 2h
 
 [[/leelokas/vacation_tracker/issues/28][#28]] - 8h
 
-[[/leelokas/vacation_tracker/issues/30][#30]] - 8h
+[[/leelokas/vacation_tracker/issues/30][#30]] - 6h
 
 [[/leelokas/vacation_tracker/issues/35][#35]] - 8h
-
-[[/leelokas/vacation_tracker/issues/37][#37]] - 6h
 
 [[/leelokas/vacation_tracker/issues/39][#39]] - 3h
 
@@ -90,11 +86,23 @@ About 100-110h of work estimated for the 3rd iteration.
 
 [[/leelokas/vacation_tracker/issues/48][#48]] - 2h
 
-[[/leelokas/vacation_tracker/issues/49][#49]] - 2h
+[[/leelokas/vacation_tracker/issues/49][#49]] - 1h
 
-[[/leelokas/vacation_tracker/issues/50][#50]] - 2h
+[[/leelokas/vacation_tracker/issues/50][#50]] - 1h
+
+[[/leelokas/vacation_tracker/issues/52][#52]] - 1h
+
+[[/leelokas/vacation_tracker/issues/53][#53]] - 1h
+
+[[/leelokas/vacation_tracker/issues/54][#54]] - 2h
+
+[[/leelokas/vacation_tracker/issues/55][#55]] - 3h
+
+[[/leelokas/vacation_tracker/issues/56][#56]] - 1h
 
 *** 4th iteration
+[[/leelokas/vacation_tracker/issues/26][#26]] - 2h
+
 [[/leelokas/vacation_tracker/issues/34][#34]] - 3h
 
 [[/leelokas/vacation_tracker/issues/44][#44]] - 2h
