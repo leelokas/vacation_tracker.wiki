@@ -57,3 +57,4 @@
 * Demo of the intermediate demo
 * New ideas from CEO: integration with 'Kohakaart', deal with the issue of PMs not being informed about vacations
 * Discussed how to improve the demo
+* Added new features to iteration 4 plan
