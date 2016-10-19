@@ -50,3 +50,10 @@
 * What we did in the last iteration.
 * Talked about upcoming - 3rd - iteration.
 * What things to keep on focus - jira integration, e-mail sending, workflow.
+
+**18.10**
+* Duration: ~47 minutes
+* Attendees: Client, Reach-U CEO, Leelo, Liis, Tanel, Janno
+* Demo of the intermediate demo
+* New ideas from CEO: integration with 'Kohakaart', deal with the issue of PMs not being informed about vacations
+* Discussed how to improve the demo
