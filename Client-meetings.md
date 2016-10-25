@@ -1,6 +1,6 @@
 **08.09**
 * Duration: ~60 minutes 
-* Attendees: Client, Liis, Janno, Tanel 
+* Attendees: Client, Liis, Janno, Tanel, Leelo
 * We made sure that we understand the problem the same way
 * Mostly we discussed about the scope of the project: 
    1. We should start development process as early as possible  
@@ -58,3 +58,14 @@
 * New ideas from CEO: integration with 'Kohakaart', deal with the issue of PMs not being informed about vacations
 * Discussed how to improve the demo
 * Added new features to iteration 4 plan
+
+**25.10**
+* Duration: ~30 minutes
+* Attendees: Client, Leelo, Liis, Tanel, Janno
+* How are things going? 
+   1. Do we have any problems? JIRA integration with our app.
+   2. Are we on track?
+   3. Discussed some corner cases.
+* Discussed feedback from the last week demo.
+* Discussed new features. 
+* What are the next main features to be developed.
