@@ -60,12 +60,12 @@
 * Added new features to iteration 4 plan
 
 **25.10**
-* Duration: ~30 minutes
+* Duration: ~35 minutes
 * Attendees: Client, Leelo, Liis, Tanel, Janno
 * How are things going? 
-   1. Do we have any problems? JIRA integration with our app.
+   1. Do we have any problems? Jira vs ldap
    2. Are we on track?
    3. Discussed some corner cases.
-* Discussed feedback from the last week demo.
+* Discussed feedback from the last weeks demo.
 * Discussed new features. 
 * What are the next main features to be developed.
