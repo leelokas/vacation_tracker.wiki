@@ -2,7 +2,7 @@
 
 There are four types of user roles: ‘user’, ‘manager’, ‘accountant’ and ‘admin’. Manager, accountant and admin also have the user role.   
 
-1. Users should be able to log in with their Reach-U LDAP account  
+1. Users should be able to log in with their Reach-U AD account  
 1. Admin should be able to assign roles to users [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-9-managing-users][UC-9]]
      1. Admin should see a list of all users 
      1. Admin should be able to assign roles to all users  
