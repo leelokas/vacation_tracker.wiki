@@ -1,7 +1,7 @@
 Deadline: 7th of November 2016
 
 * ### Application
-Project server @ https://demo.reach-u.com/
+Project server @ https://demo.reach-u.com/vacation/
 
 * ### Continuous Integration
 CI Jenkins @ https://demo.reach-u.com/jenkins/
