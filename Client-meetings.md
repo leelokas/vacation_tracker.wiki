@@ -69,3 +69,12 @@
 * Discussed feedback from the last weeks demo.
 * Discussed new features. 
 * What are the next main features to be developed.
+
+**01.11**
+* Duration: ~25 minutes
+* Attendees: Client, Leelo, Liis, Tanel, Janno
+* Showed our new outlook of the application (and new location).
+* Talked about weekly commits and mockups. 
+* Discussed about our obstacles in the process. 
+   1. ldap over jira
+   2. e-mail sending
