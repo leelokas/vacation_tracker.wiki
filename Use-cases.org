@@ -1,5 +1,7 @@
 * Use cases
 
+*Use cases marked with (T) are covered in e2e tests*
+
 ** UC-1 Saving vacation request (T)
 *Preconditions*
 
@@ -364,8 +366,6 @@ User
 - User doesn’t have any ‘Study leave’ type vacation request for current year and the number isn’t displayed
 - The ‘Study leave’ type request will be rejected by the manager ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-10-rejecting-a-request][UC-10]])
 - The user cancels a ‘Study leave’ type vacation request ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]])
-
-*Use cases marked with (T) are covered in e2e tests*
 
 *[[https://github.com/leelokas/vacation_tracker/issues?q=label%3ACalculations][Tasks]]*
 
