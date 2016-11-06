@@ -1,6 +1,6 @@
 * Use cases
 
-** UC-1 Saving vacation request
+** UC-1 Saving vacation request (T)
 *Preconditions*
 
 User is on main page
@@ -30,7 +30,7 @@ User
 
 *[[https://collaborate.uxpin.com/7020f38b3feeabb0a23841abf1e5ec73b696730e#/pages/63550304/nosidebar][Mockup page]]*
 
-** UC-2 Sending vacation request for confirmation
+** UC-2 Sending vacation request for confirmation (T) 
 
 *Preconditions*
 - User has a vacation request in 'Saved' stage 
@@ -58,7 +58,7 @@ User
 
 *[[https://collaborate.uxpin.com/7020f38b3feeabb0a23841abf1e5ec73b696730e#/pages/63616821/nosidebar][Mockup page]]*
 
-** UC-3 Sending sick leave request
+** UC-3 Sending sick leave request (T) 
 
 *Preconditions*
 
@@ -86,7 +86,7 @@ User
 
 *[[https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=label%3A%22Sick%20leave%22%20][Tasks]]*
 
-** UC-4 Confirming vacation request
+** UC-4 Confirming vacation request (T) 
 
 *Preconditions*
 - Manager has subordinates
@@ -240,7 +240,7 @@ Admin
 *[[https://collaborate.uxpin.com/7020f38b3feeabb0a23841abf1e5ec73b696730e#/pages/63553702/nosidebar][Mockup page]]*
 
 
-** UC-10 Rejecting a request
+** UC-10 Rejecting a request (T) 
 
 *Preconditions*
 - Manager has subordinates
@@ -267,7 +267,7 @@ Manager
 
 *[[https://github.com/leelokas/vacation_tracker/issues/48][Tasks]]*
 
-** UC-11 Cancelling a request
+** UC-11 Cancelling a request (T) 
 
 *Preconditions*
 - User is on the main page
@@ -295,7 +295,7 @@ User
 
 *[[https://collaborate.uxpin.com/7020f38b3feeabb0a23841abf1e5ec73b696730e#/pages/63525465/nosidebar][Mockup page]]*
 
-** UC-12 Deleting a request
+** UC-12 Deleting a request (T) 
 
 *Preconditions*
 - User is on main page
@@ -321,7 +321,7 @@ User
 
 *[[https://collaborate.uxpin.com/7020f38b3feeabb0a23841abf1e5ec73b696730e#/pages/63616821/nosidebar][Mockup page]]*
 
-** UC-13 Adding end date to ‘Sick leave’ request
+** UC-13 Adding end date to ‘Sick leave’ request (T) 
 
 *Preconditions*
 - User is on main page
@@ -364,6 +364,8 @@ User
 - User doesn’t have any ‘Study leave’ type vacation request for current year and the number isn’t displayed
 - The ‘Study leave’ type request will be rejected by the manager ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-10-rejecting-a-request][UC-10]])
 - The user cancels a ‘Study leave’ type vacation request ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]])
+
+* Use cases marked with (T) are covered in e2e tests
 
 *[[https://github.com/leelokas/vacation_tracker/issues?q=label%3ACalculations][Tasks]]*
 
