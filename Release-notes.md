@@ -22,7 +22,7 @@ Scope changes (information from the customer received too late to be implemented
 ### Bug(s):
 [Bugs](https://github.com/leelokas/vacation_tracker/issues?q=is%3Aopen+is%3Aissue+label%3ABug)
 
-### [Overview of 3rd iteration tasks](https://github.com/leelokas/vacation_tracker/projects/3)
+### [Overview of 3rd iteration tasks](https://github.com/leelokas/vacation_tracker/projects/1)
 ### [Overview of 4th iteration tasks](https://github.com/leelokas/vacation_tracker/projects/2)
 
 
