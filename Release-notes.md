@@ -1,3 +1,31 @@
+## 3rd iteration
+**Live environment** is located at http://95.85.40.120:8080/#/  
+**Reach-u environment** is located at demo.reach-u.com/vacation/#/ 
+
+Features:
+* Default vacation request values
+* Field validation when creating request
+* Different request flow when creating SICK_LEAVE request (request is automatically confirmed, end date can be added later, start date can be in the past)
+* When manager doesn't have manager, requests don't have to be confirmed
+* Vacation overview list filtering
+* Design changes
+* File export support (currently empty file, as not yet decided what should be in the file by the customer)
+* Vacation confirmation/rejecting 
+* Cancelling vacation request
+* Deleting vacation request
+
+Scope changes (information from the customer received too late to be implemented in this iteration):
+* Instead of JIRA integration, customer requested an alternative (not all users have JIRA account, would be too expensive to buy licence for just the vacation app access) - now integration planned with Reach-u Active Directory ((required a new environment setup))
+* Instead of e-mails whenever a user reaches Confirmed stage, accountants requested bulk e-mail system ((will be implemented in the new iteration))
+* Export's importance dropped significantly as accountants said they prefer bulk e-mails to file downloads
+
+### Bug(s):
+[Bugs](https://github.com/leelokas/vacation_tracker/issues?q=is%3Aopen+is%3Aissue+label%3ABug)
+
+### [Overview of 3rd iteration tasks](https://github.com/leelokas/vacation_tracker/projects/3)
+### [Overview of 4th iteration tasks](https://github.com/leelokas/vacation_tracker/projects/2)
+
+
 ## 2nd iteration
 
 **Live environment** is located at http://95.85.40.120:8080/#/
