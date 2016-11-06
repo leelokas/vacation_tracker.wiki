@@ -200,7 +200,7 @@ Accountant
   1. Select individual vacation requests for export
   1. Click on ‘select all’ for all (filtered) requests to be selected for export
 1. Accountant clicks on ‘Export’ button
-1. A file in suitable format ((yet to hear whether the file has to be .txt or .xls)) can be downloaded
+1. An .xls can be downloaded
 
 *Alternative scenario(s)*
 - Accountant hasn’t selected any requests - instead of downloading an empty file a warning message is displayed
@@ -285,8 +285,8 @@ User
 1. The request stage will be changed to ‘Save’
 1. ‘Edit’, ‘Send for confirmation’ and ‘Delete’ buttons will be active
 1. Emails about the change in request will be sent out
-1. To the user and manager
-1. If the request was in ‘Confirmed’ stage, then to accountant also
+ 1. To the user and manager
+ 1. If the request was in ‘Confirmed’ stage, then to accountant also
 
 *Alternative scenario(s)*
 - The user won’t confirm the cancellation - the request won’t be cancelled
@@ -344,7 +344,7 @@ User
 
 *[[https://github.com/leelokas/vacation_tracker/issues?utf8=%E2%9C%93&q=label%3A%22Sick%20leave%22%20][Tasks]]*
 
-** UC-14 Remaining ‘Study leave’ vacation days
+** UC-14 Remaining ‘Study leave’ vacation days (Not core, since not many student employees)
 
 *Preconditions*
 - User is logged in
