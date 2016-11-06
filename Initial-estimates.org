@@ -111,6 +111,8 @@ About 110h of work estimated for the 3rd iteration.
 [[/leelokas/vacation_tracker/issues/67][#67]] - 4h
 
 *** 4th iteration
+about  130-150h of work estimated in this iteration
+
 [[/leelokas/vacation_tracker/issues/13][#13]] - 16h
 
 [[/leelokas/vacation_tracker/issues/16][#16]] - 6h
