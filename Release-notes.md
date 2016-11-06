@@ -1,6 +1,6 @@
 ## 3rd iteration
 **Live environment** is located at http://95.85.40.120:8080/#/  
-**Reach-u environment** is located at demo.reach-u.com/vacation/#/ 
+**Reach-u environment** is located at https://demo.reach-u.com/vacation/#/
 
 Features:
 * Default vacation request values
