@@ -17,7 +17,7 @@ Features:
 Scope changes (information from the customer received too late to be implemented in this iteration):
 * Instead of JIRA integration, customer requested an alternative (not all users have JIRA account, would be too expensive to buy licence for just the vacation app access) - now integration planned with Reach-u Active Directory ((required a new environment setup))
 * Instead of e-mails whenever a user reaches Confirmed stage, accountants requested bulk e-mail system ((will be implemented in the new iteration))
-* Export's importance dropped significantly as accountants said they prefer bulk e-mails to file downloads
+* Export's importance dropped significantly as accountants said they prefer bulk e-mails to file downloads (accountant tested, and SAF import cannot be done)
 
 ### Bug(s):
 [Bugs](https://github.com/leelokas/vacation_tracker/issues?q=is%3Aopen+is%3Aissue+label%3ABug)
