@@ -181,6 +181,8 @@ about  130-150h of work estimated in this iteration
 
 [[/leelokas/vacation_tracker/issues/91][#91]] - 2h
 
+[[/leelokas/vacation_tracker/issues/56][#56]] - 1h
+
 
 *** For Final Demo
 
