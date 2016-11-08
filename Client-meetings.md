@@ -78,3 +78,13 @@
 * Discussed about our obstacles in the process. 
    1. ldap over jira
    2. e-mail sending
+
+**08.11**
+* Duration: ~35 minutes
+* Attendees: Client, Leelo, Liis, Tanel, Janno
+* Talked about last iteration - what went well, what went not so well...
+* Discussed what are we going to do in the last iteration.
+* What are some issues / obstacles so far.
+* Some feedback or how we can imporve:
+   1. Add vacation duration into xls file.
+   2. Remove '#' from the url. 
