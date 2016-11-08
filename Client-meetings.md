@@ -80,8 +80,8 @@
    2. e-mail sending
 
 **08.11**
-* Duration: ~35 minutes
-* Attendees: Client, Leelo, Liis, Tanel, Janno
+* Duration: ~40 minutes
+* Attendees: Client, Leelo, Liis, Tanel
 * Talked about last iteration - what went well, what went not so well...
 * Discussed what are we going to do in the last iteration.
 * What are some issues / obstacles so far.
