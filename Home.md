@@ -2,9 +2,13 @@ Welcome to the Vacation Tracker wiki!
 
 ### [Project proposal](https://courses.cs.ut.ee/2016/tvp/fall/uploads/Main/VacationTracking.pdf)
 
-### Project server @ http://95.85.40.120:8080/
+### Application
+Old project server @ http://95.85.40.120:8080/  
+Reach-u server @ https://demo.reach-u.com/vacation/
 
-### CI Jenkins @ http://95.85.40.120:8083/
+### Continuous Integration
+Old CI Jenkins @ http://95.85.40.120:8083/  
+Reach-U Jenkins @ https://demo.reach-u.com/jenkins/
 
 ### Project members:
 Liis Mäeots (lucyhilltop)  
