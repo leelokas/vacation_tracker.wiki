@@ -88,3 +88,10 @@
 * Some feedback or how we can imporve:
    1. Add vacation duration into xls file.
    2. Remove '#' from the url. 
+
+**15.11**
+* Duration: ~20 minutes
+* Attendees: Client, Leelo, Liis, Tanel, Janno. 
+* Talked about previous issues/obstacles. 
+* Discussed what we have done so far.
+* What we are going to do in this iteration. 
