@@ -6,7 +6,7 @@
 ### Code review. 
 Pull the code from the source code repository, build it and analyze the source code. List the bugs you found, design issues, antipatterns, inefficient code, etc.
 ### Installation test. 
-No problems, getting the app up and running was very easy.
+No problems, getting the app up and running was very easy on a Linux machine.
 ### Acceptance test. 
 **Note:** Acceptance test is being run based on the 3rd iteration release notes and in the http://pardiralli.herokuapp.com/ environment
 #### Search page
