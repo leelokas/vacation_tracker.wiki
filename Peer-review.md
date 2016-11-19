@@ -6,6 +6,15 @@
 ### Code review. 
 Pull the code from the source code repository, build it and analyze the source code. List the bugs you found, design issues, antipatterns, inefficient code, etc.
 ### Installation test. 
-From the source code, get the application up and running in your environment. Describe the problems you faced and propose solutions to ease the installation.
+No problems, getting the app up and running was very easy.
 ### Acceptance test. 
-Taking requirements into account, check the functionality of the application and verify whether it corresponds to the requirements. Make sure what features are supposed to work in the version you are conducting tests upon, you might need to communicate with the reviewed team for this.
+**Note:** Acceptance test is being run based on the 3rd iteration release notes and in the http://pardiralli.herokuapp.com/ environment
+#### Search page
+From use case 2 point 3.1 doesn't seem to be implemented yet
+#### Insertion page
+"Partide lisamine" ("Inserting ducks") page exists, but doesn't seem to appear in the navbar (e.g user cannot navigate there on their own, a link has to be provided) (page title is also 'Otsi' instead of something more relevant)
+No message about the (un)successful insertion appears
+Ducks cannot cost anything other than integers (i.e a cost of a duck cannot be 1.5)
+Currently when adding bought items, the count in the main page increases, but I cannot seem to be able to see the ducks in search (only 9 ducks are visible in search)
+#### Statistics page
+
