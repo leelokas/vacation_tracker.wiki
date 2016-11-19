@@ -12,7 +12,7 @@
 
 * log out button causes an error
 
-* The code style looks pretty good
+* The code style looks pretty good. Only improvement could be in the usage of comments - good code is self-explanatory. If you don't understand what the code does then you should extract some logic into another methods or use better variable names. For example IndexController.java index(Model model) method has too many unnecessary comments.
 
 ### Installation test. 
 * No problems, getting the app up and running was very easy on a Linux machine.
@@ -51,6 +51,6 @@ We assume it's because of the settings page functionality of opening and closing
 * Definition of done: "The team members all need to agree that a task has been completed with sufficient quality" - if everyone all agreed it was done, why 2 more team members have added commits to it after closing the issue?
 
 #### Settings page
-* The open and close buttons don't change the webstore that's supposed to be on the main page. 
+* The open and close buttons don't change the webstore that's supposed to be on the main page. The reason seems to be in IndexController - canBuyRightNow is true only if there exists a Race with no finish date. But the finish field of Race has @NotNull annotation and the admin cannot save a Race with no end date.
 
 * Currently a new race can only be added when there are no open races (but what if the user wants to plan ahead the new race while the current one is still ongoing?)
