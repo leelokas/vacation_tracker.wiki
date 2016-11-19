@@ -4,9 +4,12 @@
 ### [Pardiralli](https://github.com/pardiralli-dev/pardiralli)
 
 ### Comments
-If you write that you have a working CI, why/how is your heroku app out of date? 
-Navbar is not uniform (navbar on main page and navbar on search page are different for example)
-Error messages (currently a block of red background and text) could look a lot better
+If you write that you have a working CI, why/how is your heroku app out of date?   
+
+Navbar is not uniform (navbar on main page and navbar on search page are different for example)  
+
+Error messages (currently a block of red background and text) could look a lot better  
+
 log out button causes an error
 ### Installation test. 
 No problems, getting the app up and running was very easy on a Linux machine.
