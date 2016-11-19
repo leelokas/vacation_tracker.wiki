@@ -35,6 +35,8 @@ It is possible to enter an end date that is before the start date (not just erro
 Literally nothing from [3rd iteration main page notes](https://github.com/pardiralli-dev/pardiralli/wiki/III-iteration#main-page) is done. http://pardiralli.herokuapp.com/ shows just a message 'Praegu on ostmine kinni, vabandame!'
 We assume it's because of the settings page functionality of opening and closing the webstore that's not working. Once html is manually changed the webstore becomes visible.
 
+User can enter a phone number with decimal points, e.g. 0.1234 is a "valid" number.
+
 Also the user is not able to navigate anywhere else in the app from the main page.
 
 #### Bank links
