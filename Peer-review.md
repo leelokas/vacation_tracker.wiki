@@ -13,8 +13,11 @@ No problems, getting the app up and running was very easy on a Linux machine.
 From use case 2 point 3.1 doesn't seem to be implemented yet
 #### Insertion page
 "Partide lisamine" ("Inserting ducks") page exists, but doesn't seem to appear in the navbar (e.g user cannot navigate there on their own, a link has to be provided) (page title is also 'Otsi' instead of something more relevant)
+
 No message about the (un)successful insertion appears
+
 Ducks cannot cost anything other than integers (i.e a cost of a duck cannot be 1.5)
+
 Currently when adding bought items, the count in the main page increases, but I cannot seem to be able to see the ducks in search (only 9 ducks are visible in search)
 #### Statistics page
 
