@@ -12,6 +12,8 @@
 
 * log out button causes an error
 
+* The code style looks pretty good
+
 ### Installation test. 
 * No problems, getting the app up and running was very easy on a Linux machine.
 
