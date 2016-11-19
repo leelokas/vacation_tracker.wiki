@@ -11,12 +11,16 @@
 * Error messages (currently a block of red background and text) could look a lot better  
 
 * log out button causes an error
+
 ### Installation test. 
 * No problems, getting the app up and running was very easy on a Linux machine.
+
 ### Acceptance test and Code review. 
 **Note:** Acceptance test is being run based on the 3rd iteration release notes
+
 #### Search page
 * From use case 2 point 3.1 doesn't seem to be implemented yet
+
 #### Insertion page
 * No message about the (un)successful insertion appears
 
