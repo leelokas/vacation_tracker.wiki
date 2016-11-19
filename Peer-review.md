@@ -25,5 +25,7 @@ Currently when adding bought items, the count in the main page increases, but I 
 User can enter a phone number with letters in it.
 
 Duck IDs are not unique - it's always 999999
+
+If /search url is opened on 2 tabs then the search_async shares results in tabs. E.g. user pushes "Otsi!" in both tabs -> scrolls to the end in one tab -> cannot scroll to the end in the other tab because /search_async request thinks there are no more search results to show.
 #### Statistics page
 
