@@ -25,7 +25,7 @@ If /search url is opened on 2 tabs then the search_async shares results in tabs.
 #### Statistics page
 It is possible to enter an end date that is before the start date (not just error messages, but disabling dates in the calendar popup or something similar would be good)
 
-"Kogutud raha" is different and wrong in every page. E.g. when there are 8 ducks bought and the total sum is 56€ then on Home page "Avaleht" the sum in 8€, on Statistics graph the sum in 0.42€ and on CSV file the sum is 1€
+"Kogutud raha" is different and wrong in every page. E.g. when there are 8 ducks bought and the total sum is 56€ then on Home page "Avaleht" the sum is 8€, on Statistics graph the sum is 0.42€ and on CSV file the sum is 1€
 
 #### Main page
 Literally nothing from [3rd iteration main page notes](https://github.com/pardiralli-dev/pardiralli/wiki/III-iteration#main-page) is done. http://pardiralli.herokuapp.com/ shows just a message 'Praegu on ostmine kinni, vabandame!'
