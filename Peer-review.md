@@ -19,5 +19,9 @@ No message about the (un)successful insertion appears
 Ducks cannot cost anything other than integers (i.e a cost of a duck cannot be 1.5)
 
 Currently when adding bought items, the count in the main page increases, but I cannot seem to be able to see the ducks in search (only 9 ducks are visible in search)
+
+"Kogutud raha" is different and wrong in every page. E.g. when there are 8 ducks bought and the total sum is 56€ then on Home page "Avaleht" the sum in 8€, on Statistics graph the sum in 0.42€ and on CSV file the sum is 1€
+
+User can enter a phone number with letters in it.
 #### Statistics page
 
