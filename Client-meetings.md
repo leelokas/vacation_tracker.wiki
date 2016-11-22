@@ -95,3 +95,10 @@
 * Talked about previous issues/obstacles. 
 * Discussed what we have done so far.
 * What we are going to do in this iteration. 
+
+**22.11**
+* Duration: ~20 minutes
+* Attendees: Client, Leelo, Liis, Tanel, Janno
+* Main focus was on our progress - how we are things going and what we have done so far.
+* Peer review discussion
+* Next steps
