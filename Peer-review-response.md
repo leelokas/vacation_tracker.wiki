@@ -1,6 +1,6 @@
-*The review:* https://bitbucket.org/rommelk/kanguru/wiki/Peer%20review
+**The review:** https://bitbucket.org/rommelk/kanguru/wiki/Peer%20review
 
-Acceptance test.
+**Acceptance test.**
 * Use cases have now been updated to reflect actual labels used in the application. 
 
 * Use case 3 has also been modified to reflect how the application actually works. 
