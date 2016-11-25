@@ -12,7 +12,7 @@ User is on main page
 User
 
 *Main scenario*
-1. User clicks on ‘Add new’ button
+1. User clicks on ‘Create new’ button
 1. User selects the vacation type from a dropdown - type ‘Paid’ is default
 1. User selects the start date
 1. User selects the end date
@@ -23,7 +23,6 @@ User
 1. The request shows under User’s vacation requests list in ‘Saved’ stage
 
 *Alternative scenario(s)*
-- If user enters invalid start/end date(s), an error message will be displayed and request cannot be saved
 - If user clicks ‘Cancel’ or ‘X’ instead of ‘Save’, request will not be saved, the user is redirected to main page
 - If user clicks browser’s ‘Back’ button, request will not be saved, edit-view is closed, the user is redirected to last visited URL
 - User chooses vacation type ‘Sick leave’ - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-3-sending-sick-leave-request][UC-3]]
@@ -71,18 +70,18 @@ User is on main page
 User
 
 *Main scenario*
-1. User clicks on ‘Add new’ button
+1. User clicks on ‘Create new’ button
 1. User selects ‘Sick leave’ vacation type from dropdown
 1. User selects the start date
-1. The payment type is defaulted to ‘paid with salary’
-1. User clicks ‘Send for confirmation’ button
+1. The payment type is defaulted to ‘With next salary’
+1. User clicks 'Save' button
+1. User clicks ‘Send for confirmation’ button 
 1. User is shown a confirmation message about the successful request
 1. Request is automatically in ‘Confirmed’ stage
 1. Emails about the new request are sent to user, their manager and accountant
 1. User can add the end date of the request ([[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-13-adding-end-date-to-sick-leave-request][UC-13]])
 
 *Alternative scenario(s)*
-- If user enters invalid start/end date(s), an error message will be displayed and request cannot be saved
 - If user clicks browser’s ‘Back’ button, request will not be saved, edit-view is closed, the user is redirected to last visited URL
 - If the user clicks ‘Save’ instead of ‘Send for confirmation’, UC-1 applies, but user won’t be able to enter end date until request is in ‘Confirmed’ stage. 
 
