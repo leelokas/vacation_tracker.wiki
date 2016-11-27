@@ -10,7 +10,7 @@
 * If the input data format changes, the developer will be able to make the required changes in < 20 person-hours (Extensibility)
 * The new user should be able to learn the application under 30 minutes. (Ease of Use) 
 * The application should work 95% of the time. (Reliability)
-* Only authorized users are allowed to use the application. (Security)
+* _**Only authorized users are allowed to use the application. (Security)** (/register page should be removed, then completely verified, currently jmeter requests against API give no results)_
 * Initial architectural choices should be JHispter with AngularJS and Spring boot.
 * A filtering to get all vacations of all users of a span of a year will not take longer than 5 seconds under normal conditions (Internet speed >15.0 Mbps).
 * Emails should be sent with a latency of no greater than 15 minutes.
