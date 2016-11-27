@@ -1,7 +1,21 @@
 ## 4th iteration
 **Vacation tracker application** is located at https://demo.reach-u.com/vacation/#/
+**Jenkins** is located at https://demo.reach-u.com/jenkins/
 
 ### Features:
+* Non-functional requirements' verification is located **[here](https://github.com/leelokas/vacation_tracker/wiki/Non-functional-requirements)**
+* Peer review is located **[here](https://github.com/leelokas/vacation_tracker/wiki/Peer-review)**
+* Peer review response is located **[here](https://github.com/leelokas/vacation_tracker/wiki/Peer-review-response)**
+* Request detail view is now in a modal like create new view
+* In Overview and My vacations tab, filtering is now supported
+* Selecting vacations in Overview tab and exporting them is now supported
+* Users with the accountant role also see 'payment type' in overview, users without accountant role do not
+* Vacation download is now available to all users
+* Some bugfixes
+* Active directory login is now integrated
+* Calculations for remaining vacation days are now implemented and displayed under My vacations tab
+* The e-mails to accountant are now sent in bulk on Mondays
+* 
 
 ### Scope changes:
 
