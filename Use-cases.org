@@ -199,7 +199,7 @@ Accountant
 1. The accountant can sort/filter the overview to their liking
 1. The accountant can
   1. Select individual vacation requests for export
-  1. Click on ‘select all’ for all (filtered) requests to be selected for export
+  1. Click on the checkbox in the table header for all (filtered) requests to be selected for export
 1. Accountant clicks on ‘Export’ button
 1. An .xls can be downloaded
 
