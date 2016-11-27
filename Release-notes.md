@@ -14,7 +14,7 @@
 * Some bugfixes
 * Active directory login is now integrated
 * Calculations for remaining vacation days are now implemented and displayed under My vacations tab
-* The e-mails to accountant are now sent in bulk on Mondays
+* The e-mails to accountant are now sent in bulk on Mondays, UC-6 was updated to reflect the iteration 3 scope changes
 * 
 
 ### Scope changes:
