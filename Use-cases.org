@@ -142,20 +142,20 @@ User
 ** UC-6 Vacation request reaches ‘Confirmed’ stage
 
 *Preconditions*
-- The vacation request is in ‘Planned’ stage
-- There’s 7 work days left until request’s start date
+- The request has 7-14 days until the beginning of the vacation
 
 *Primary actor*
 
 Application
 
 *Main scenario*
-1. The application automatically changes request stage from ‘Planned’ to ‘Confirmed’
-1. The application sends out emails to user, their manager and the accountant about the request reaching ‘Confirmed’ stage
+1. Every Monday all vacation requests that start some time during next week are gathered into one e-mail that is sent to the accountant
+1. If e-mail about the vacation is sent to the accountant, the status of vacation request changes to 'Confirmed'
+1. When vacation status changes, e-mails are sent out to vacation request owner and their manager
 
 *Alternative scenario(s)*
 - User cancels the request - [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-11-cancelling-a-request][UC-11]], [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-2-sending-vacation-request-for-confirmation][UC-2]]
-
+- If a user creates a vacation request that starts sometime during the next week after the e-mail to the accountant is sent out, then the e-mail with vacation request details is sent separately to the accountant.
 *[[https://github.com/leelokas/vacation_tracker/issues?q=label%3A%22Stage+4%22][Tasks]]*
 
 ** UC-7 Remaining ‘Paid’ vacation days
