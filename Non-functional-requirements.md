@@ -1,9 +1,10 @@
 # Non-functional requirements
 
+**The verified requirements are in bold**
 
 * The application should have 0 CSS mistakes according to [CSS Validator](https://jigsaw.w3.org/css-validator/validator.html.en).
 * The application should scale 100% with desktop, tablet and mobile screen sizes.
-* Vacation can be planned with minimum 7 clicks or under 2 minutes.
+* **Vacation can be planned with minimum 7 clicks or under 2 minutes.**
 * The application should support the latest web browser (Chrome v53.0+ and Firefox v48.0+ ) versions.
 * XML file download will not take longer than 5 seconds under normal conditions (Internet speed >15.0 Mbps).
 * If the input data format changes, the developer will be able to make the required changes in < 20 person-hours (Extensibility)
