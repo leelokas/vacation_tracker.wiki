@@ -2,6 +2,8 @@
 **Vacation tracker application** is located at https://demo.reach-u.com/vacation/#/  
 **Jenkins** is located at https://demo.reach-u.com/jenkins/
 
+**NB!** As of this iteration, the application cannot be run locally due to the active directory login implementation
+
 ### Features:
 * Non-functional requirements' verification is located **[here](https://github.com/leelokas/vacation_tracker/wiki/Non-functional-requirements)**
 * Peer review is located **[here](https://github.com/leelokas/vacation_tracker/wiki/Peer-review)**
