@@ -11,7 +11,7 @@
 * A new user should be able to learn the application under 30 minutes. (Ease of Use) 
 * The application should work 95% of the time. (Reliability)
 * **Only authorized users are allowed to use the application. (Security)**
-* Initial architectural choices should be JHispter with AngularJS and Spring boot.
+* **Initial architectural choices should be JHispter with AngularJS and Spring boot.**
 * A filtering to get all vacations of all users of a span of a year will not take longer than 5 seconds under normal conditions (Internet speed >15.0 Mbps).
 * Emails should be sent with a latency of no greater than 15 minutes.
-* The application should notify the user with an warning message if they haven't planned a vacation with 14 consecutive days for the current year.
+* **The application should notify the user with an warning message if they haven't planned a vacation with 14 consecutive days for the current year.**
