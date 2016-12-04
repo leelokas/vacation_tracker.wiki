@@ -4,17 +4,17 @@
 
 * The application should have 0 CSS mistakes according to [CSS Validator](https://jigsaw.w3.org/css-validator/validator.html.en).
 * The application should scale 100% with desktop, tablet and mobile screen sizes
-* **Vacation can be planned with minimum 7 clicks or under 2 minutes**
+* **[Vacation can be planned with minimum 7 clicks or under 2 minutes](https://github.com/leelokas/vacation_tracker/wiki/Non-functional-requirements#7-clicks-to-sending-in-a-vacation-request)**
 * The application should support the latest web browser (Chrome v53.0+ and Firefox v48.0+ ) versions.
 * XML file download will not take longer than 5 seconds under normal conditions (Internet speed >15.0 Mbps).
 * If the input data format changes, the developer will be able to make the required changes in < 20 person-hours (Extensibility)
-* **A new user should be able to learn the application under 30 minutes. (Ease of Use)**
+* **[A new user should be able to learn the application under 30 minutes. (Ease of Use)](https://github.com/leelokas/vacation_tracker/wiki/Non-functional-requirements#ease-of-use)**
 * The application should work 95% of the time. (Reliability)
-* **Only authorized users are allowed to use the application. (Security)**
+* **[Only authorized users are allowed to use the application. (Security)](https://github.com/leelokas/vacation_tracker/wiki/Non-functional-requirements#security)**
 * **Initial architectural choices should be JHispter with AngularJS and Spring boot.**
 * A filtering to get all vacations of all users of a span of a year will not take longer than 5 seconds under normal conditions (Internet speed >15.0 Mbps).
 * Emails should be sent with a latency of no greater than 15 minutes.
-* **The application should notify the user with an warning message if they haven't planned a vacation with 14 consecutive days for the current year.**
+* **[The application should notify the user with an warning message if they haven't planned a vacation with 14 consecutive days for the current year.](https://github.com/leelokas/vacation_tracker/wiki/Non-functional-requirements#warning-message)**
 
 #### Ease of use
 Ease of use requirement was tested on several Reach-U employees. The testers were given a laptop with the application running and were told to do various tasks as a regular user:
