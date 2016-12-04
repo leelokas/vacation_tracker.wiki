@@ -35,5 +35,4 @@ Security was tested when we tried to use the API with Jmeter without logging in.
 Warning message was implemented with task #91
 
 7 clicks to sending in a vacation request:
-![1](https://slack-files.com/T0CG0EB97-F3B43J38X-e01d26bc41)
-![2](https://slack-files.com/T0CG0EB97-F3B3S3V6J-2b1ccff225)
+For some reason uploading pictures in github wiki isn't really working for me, so pictures of the 7 clicks can be found [here](https://drive.google.com/file/d/0By3gXfob7ONlUXd1cU1LelRySlk/view?usp=sharing)
