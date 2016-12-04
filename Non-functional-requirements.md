@@ -18,12 +18,12 @@
 
 #### Ease of use
 Ease of use requirement was tested on several Reach-U employees. The testers were given a laptop with the application running and were told to do various tasks as a regular user:  
-1. Create a vacation request and send it to the manager for confirmation  
-1. Create (and end) a sick leave request  
-1. Download data about the requests that they found interesting  
+* Create a vacation request and send it to the manager for confirmation  
+* Create (and end) a sick leave request  
+* Download data about the requests that they found interesting  
 They were also told to pretend to be managers and admins (i.e log in with admin user):  
-1. Confirm a vacation request  
-1. Create/Edit User  
+* Confirm a vacation request  
+* Create/Edit User  
 
 All testers managed the tasks required of them. However, several improving points were pointed out by the testers.
 * Notifications should be available longer (several testers couldn't read them through, before the messages disappeared). This shall be implemented with task #111  
