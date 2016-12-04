@@ -1,6 +1,6 @@
 # Non-functional requirements
 
-**The verified requirements are in bold**
+**The verified requirements are linked to explanations**
 
 * The application should have 0 CSS mistakes according to [CSS Validator](https://jigsaw.w3.org/css-validator/validator.html.en).
 * The application should scale 100% with desktop, tablet and mobile screen sizes
