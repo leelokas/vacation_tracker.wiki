@@ -115,7 +115,7 @@ Manager
 
 *[[https://github.com/leelokas/vacation_tracker/issues?q=label%3A%22Stage+3%22][Tasks]]*
 
-** UC-5 Vacation overview list
+** UC-5 Vacation overview list (T)
 
 *Preconditions*
 
@@ -211,7 +211,7 @@ Accountant
 
 *[[https://collaborate.uxpin.com/7020f38b3feeabb0a23841abf1e5ec73b696730e#/pages/63525472/nosidebar][Mockup page]]*
 
-** UC-9 Managing users
+** UC-9 Managing users (T)
 
 *Preconditions*
 - Admin is logged in
