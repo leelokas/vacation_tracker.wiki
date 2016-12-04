@@ -17,18 +17,18 @@
 * **[The application should notify the user with an warning message if they haven't planned a vacation with 14 consecutive days for the current year.](https://github.com/leelokas/vacation_tracker/wiki/Non-functional-requirements#warning-message)**
 
 #### Ease of use
-Ease of use requirement was tested on several Reach-U employees. The testers were given a laptop with the application running and were told to do various tasks as a regular user:
-1. Create a vacation request and send it to the manager for confirmation
-1. Create (and end) a sick leave request
-1. Download data about the requests that they found interesting
-They were also told to pretend to be managers and admins (i.e log in with admin user):
-1. Confirm a vacation request
-1. Create/Edit User
+Ease of use requirement was tested on several Reach-U employees. The testers were given a laptop with the application running and were told to do various tasks as a regular user:  
+1. Create a vacation request and send it to the manager for confirmation  
+1. Create (and end) a sick leave request  
+1. Download data about the requests that they found interesting  
+They were also told to pretend to be managers and admins (i.e log in with admin user):  
+1. Confirm a vacation request  
+1. Create/Edit User  
 
 All testers managed the tasks required of them. However, several improving points were pointed out by the testers.
-* Notifications should be available longer (several testers couldn't read them through, before the messages disappeared). This shall be implemented with task #111
-* There should be information that you're supposed to send the request for confirmation after editing a request as well as when creating a request. Also implemented with task #111
-* One tester thought the colours of the buttons (Edit, Delete, etc) were too bright and colourful and didn't match the colour scheme. We decided against changing the colours as of this point.
+* Notifications should be available longer (several testers couldn't read them through, before the messages disappeared). This shall be implemented with task #111  
+* There should be information that you're supposed to send the request for confirmation after editing a request as well as when creating a request. Also implemented with task #111  
+* One tester thought the colours of the buttons (Edit, Delete, etc) were too bright and colourful and didn't match the colour scheme. We decided against changing the colours as of this point.  
 Overall the test users found the application to be easy to use and everyone managed to pass the tests with less than 12 minutes.
 
 #### Security
