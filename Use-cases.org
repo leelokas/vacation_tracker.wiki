@@ -158,7 +158,7 @@ Application
 - If a user creates a vacation request that starts sometime during the next week after the e-mail to the accountant is sent out, then the e-mail with vacation request details is sent separately to the accountant.
 *[[https://github.com/leelokas/vacation_tracker/issues?q=label%3A%22Stage+4%22][Tasks]]*
 
-** UC-7 Remaining ‘Paid’ vacation days
+** UC-7 Remaining ‘Paid’ vacation days (T)
 
 *Preconditions*
 
