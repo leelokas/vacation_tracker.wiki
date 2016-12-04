@@ -38,4 +38,4 @@ Security was tested when we tried to use the API with Jmeter without logging in.
 Warning message was implemented with task #91
 
 #### 7 clicks to sending in a vacation request
-For some reason uploading pictures in github wiki isn't really working for me, so pictures of the 7 clicks can be found [here](https://drive.google.com/file/d/0By3gXfob7ONlUXd1cU1LelRySlk/view?usp=sharing)
+For some reason uploading pictures in github wiki isn't really working for me, so pictures of the 7 clicks can be found [here](https://drive.google.com/open?id=0By3gXfob7ONlMXEzdnpFSWxfaGM)
