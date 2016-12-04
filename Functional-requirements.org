@@ -42,7 +42,7 @@ There are four types of user roles: ‘user’, ‘manager’, ‘accountant’ 
 1. Users should be able to see an overview of co-workers’ planned vacations [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-5-vacation-overview-list][UC-5]] 
 1. Managers should be able to see a list of all the "Sent" requests by their subordinates yet to be confirmed
 1. Users can sort and filter vacations list [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-5-vacation-overview-list][UC-5]] 
-1. Accountants should be able to export the vacations of their selected users and/or time period in XML  [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-8-export-vacations][UC-8]]
+1. Accountants should be able to export the vacations of their selected users and/or time period in XLS  [[https://github.com/leelokas/vacation_tracker/wiki/Use-cases#uc-8-export-vacations][UC-8]]
      1. Accountants are able to select all the vacations from the overview table with ‘select all’ option 
      1. Accountants are able to select vacations from the overview table individually 
      1. There is an export button available to accountants in the overview table 
