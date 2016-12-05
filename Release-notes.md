@@ -5,9 +5,7 @@
 **NB!** As of this iteration, the application cannot be run locally due to the active directory login implementation
 
 ### Features:
-* Non-functional requirements' verification is located **[here](https://github.com/leelokas/vacation_tracker/wiki/Non-functional-requirements)**
-* Peer review is located **[here](https://github.com/leelokas/vacation_tracker/wiki/Peer-review)**
-* Peer review response is located **[here](https://github.com/leelokas/vacation_tracker/wiki/Peer-review-response)**
+
 * Request detail view is now in a modal like create new view
 * In Overview and My vacations tab, filtering is now supported
 * Selecting vacations in Overview tab and exporting them is now supported
