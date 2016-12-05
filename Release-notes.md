@@ -2,19 +2,22 @@
 **Vacation tracker application** is located at https://demo.reach-u.com/vacation/#/  
 **Jenkins** is located at https://demo.reach-u.com/jenkins/
 
-**NB!** As of this iteration, the application cannot be run locally due to the active directory login implementation
+**NB!** As of this iteration, the application cannot be run locally due to the active directory login implementation (if you want to run the application locally, comment out line 63 in com.reach_u.vacation.config.SecurityConfiguration)
 
 ### Features:
 
 * Request detail view is now in a modal like create new view
-* In Overview and My vacations tab, filtering is now supported
+* In Overview, User management and My vacations tab, filtering is now supported
 * Selecting vacations in Overview tab and exporting them is now supported
 * Users with the accountant role also see 'payment type' in overview, users without accountant role do not
 * Vacation download is now available to all users
 * Some bugfixes
 * Active directory login is now integrated
 * Calculations for remaining vacation days are now implemented and displayed under My vacations tab
-* The e-mails to accountant are now sent in bulk on Mondays, UC-6 was updated to reflect the iteration 3 scope changes
+* The information to accountant is sent in one 'bulk' e-mail with the xls file on Mondays, UC-6 was updated to reflect the iteration 3 scope changes
+* Comments were introduced, but not yet completed
+* Application is now available in Estonian
+* Study leave calculations are now implemented and displayed under My vacations tab (if the user has any study leave type vacations)
 * 
 
 ### Scope changes:
