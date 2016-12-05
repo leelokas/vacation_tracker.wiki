@@ -14,3 +14,8 @@ https://demo.reach-u.com/jenkins/
 [Tasks planned for final demo](../milestone/5)  
 [Tasks planned for future (Roadmap)](../milestone/6)  
 ### [Release notes](Release-notes)
+
+**Some test AD users**
+* kasutaja/kasutaja123
+* mari-liis.mannik/kasutaja123
+* igor.zaikovski/kasutaja123
