@@ -10,13 +10,13 @@ https://demo.reach-u.com/vacation/
 ### Jenkins  
 https://demo.reach-u.com/jenkins/
 
-* ### [Detailed requirements](Use-cases)
+### [Detailed requirements](Use-cases)
 
-* ### Scope
+### Scope
 [Tasks planned in 4th Iteration](../milestone/4)  
 [Initial time estimates](Initial-estimates)  
 [Tasks planned for final demo](../milestone/5)  
 [Tasks planned for future (Roadmap)](../milestone/6)  
 
 
-* ### [Release notes](Release-notes)
+### [Release notes](Release-notes)
