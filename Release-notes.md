@@ -18,7 +18,7 @@
 * Comments were introduced, but not yet completed
 * Application is now available in Estonian
 * Study leave calculations are now implemented and displayed under My vacations tab (if the user has any study leave type vacations)
-* 
+* Several new tasks were made to Roadmap about improving current features
 
 ### Scope changes:
 
