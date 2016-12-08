@@ -102,3 +102,12 @@
 * Main focus was on our progress - how we are things going and what we have done so far.
 * Peer review discussion
 * Next steps
+
+**08.12**
+* Duration: ~25 minutes
+* Attendees: Client, Leelo, Liis, Tanel, Janno
+* Main focus was on last iteration:
+   1. We made a small conclusion what we did.
+   2. What is still to come. 
+* Discussed options how to imporve the application in the near future.
+* Talked about team who we reviewed
