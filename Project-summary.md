@@ -19,3 +19,5 @@ The project was built using JHipster, which was how we planned from the start. T
 ## Future
 The application will be launched on January 1st, 2017. The team will do their best to finish with some of the more desired tweaks before that and will continue to support the application to an extent that is yet to be discussed with the customer
 
+The Lessons learned document can be found [here](https://docs.google.com/spreadsheets/d/1SOYi_44OBYrZzPJUivEQIiSsXJ0AKP-Z1IsJbIpd_T0/edit?usp=sharing)
+
